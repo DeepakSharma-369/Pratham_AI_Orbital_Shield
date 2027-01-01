@@ -1,0 +1,6 @@
+{
+  "name": "Pratham: AI Orbital Shield",
+  "description": "Interactive orbital debris solar-thermal defense simulation and Gemini AI mission briefing console created by Deepak Sharma (Yamuna Nagar, Haryana, India).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
